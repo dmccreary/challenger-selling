@@ -1,7 +1,7 @@
 ---
 title: "Challenger Principles Explorer"
 description: "Learners reveal the three Challenger principles (teach, tailor, take control) with examples, see how they work together, and answer three scenario questions with one attempt each."
-image: /sims/challenger-principles-explorer/challenger-principles-explorer.png
+image: sims/challenger-principles-explorer/challenger-principles-explorer.png
 og:image: /sims/challenger-principles-explorer/challenger-principles-explorer.png
 twitter:image: /sims/challenger-principles-explorer/challenger-principles-explorer.png
 social:

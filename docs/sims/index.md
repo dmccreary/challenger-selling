@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for Challenger Selling"
 description: "A list of all the MicroSims used in the Challenger Selling course"
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
 hide:
     toc

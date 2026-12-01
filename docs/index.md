@@ -1,7 +1,7 @@
 ---
 title: 'Challenger Selling'
 description: 'Learn to combine Challenger Sales methodology, persuasive storytelling, and AI-assisted tools to teach buyers new insights and move complex decisions forward.'
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
 hide:

@@ -1,7 +1,7 @@
 ---
 title: "Integration Architect"
 description: "Learners choose which sales systems to integrate and route three story data flows between them, then see their architecture drawn as a diagram with valid and misrouted flows highlighted."
-image: /sims/integration-architect/integration-architect.png
+image: sims/integration-architect/integration-architect.png
 og:image: /sims/integration-architect/integration-architect.png
 twitter:image: /sims/integration-architect/integration-architect.png
 social:

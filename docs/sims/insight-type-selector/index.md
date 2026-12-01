@@ -1,7 +1,7 @@
 ---
 title: "Insight Type Selector"
 description: "Learners choose a Warmer, Rational Drowning, or Rock Star insight for three customer mindsets, explain their choice, and see an example of the right insight applied."
-image: /sims/insight-type-selector/insight-type-selector.png
+image: sims/insight-type-selector/insight-type-selector.png
 og:image: /sims/insight-type-selector/insight-type-selector.png
 twitter:image: /sims/insight-type-selector/insight-type-selector.png
 social:

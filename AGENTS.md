@@ -40,7 +40,11 @@ Where things live:
 ```
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
-plugins/social_override.py  og:/twitter: meta-tag hook
+overrides/main.html         og:/twitter: meta-tag theme override (replaces
+                             the old plugins/social_override.py hook — works
+                             on both MkDocs and Zensical)
+hooks/mkdocs_serve_warning.py  MkDocs-only guard: warns on `mkdocs serve`
+                             (Zensical never loads it)
 docs/chapters/              chapter content, one directory per chapter
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim
@@ -50,11 +54,26 @@ docs/img/                   cover image, license badge, mascot poses
 
 ## Build and serve rules
 
+- This book is built and **deployed with Zensical** (`zensical build`,
+  the Rust-based successor to MkDocs from the Material team) via
+  `.github/workflows/docs.yml`, not `mkdocs gh-deploy`. It reads the same
+  `mkdocs.yml`, so keep changes compatible with both builders.
+  `theme.custom_dir: overrides` holds `overrides/main.html`, a Jinja
+  template override that injects per-page `og:image`/`twitter:image`
+  social-preview tags from each page's `image:` frontmatter — this works
+  on both builders and replaced an older `plugins/social_override.py`
+  MkDocs-only hook that Zensical can't load. **Never start or kill
+  `zensical serve`**, for the same reason as `mkdocs serve` below.
 - **Never start or kill `mkdocs serve`.** The author runs it in their own
   terminal so they can watch the console for rebuild errors. Starting a second
   server silently binds a different port and produces confusing results.
-- To check your work, use `mkdocs build --strict`. Strict mode turns broken
-  nav links and missing files into errors instead of warnings.
+  Note that MkDocs does not rewrite relative `<iframe src>` paths on
+  top-level pages the way Zensical does — `hooks/mkdocs_serve_warning.py`
+  warns about this automatically when `mkdocs serve` runs.
+- To check your work, use `mkdocs build --strict` (the authoritative check
+  — still catches nav/link breaks Zensical doesn't flag) **and**
+  `zensical build -s` (faster for quick iteration). Strict mode turns
+  broken nav links and missing files into errors instead of warnings.
 - Every new page must be added to the `nav:` block in `mkdocs.yml`. A page that
   exists on disk but not in `nav:` is invisible to readers and trips
   `--strict`.

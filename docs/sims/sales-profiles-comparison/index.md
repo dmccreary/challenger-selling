@@ -1,7 +1,7 @@
 ---
 title: "Sales Profiles Comparison"
 description: "Learners reveal the five CEB sales profiles, compare their share of star performers in complex sales using verified research data, and answer three questions with one attempt each."
-image: /sims/sales-profiles-comparison/sales-profiles-comparison.png
+image: sims/sales-profiles-comparison/sales-profiles-comparison.png
 og:image: /sims/sales-profiles-comparison/sales-profiles-comparison.png
 twitter:image: /sims/sales-profiles-comparison/sales-profiles-comparison.png
 social:

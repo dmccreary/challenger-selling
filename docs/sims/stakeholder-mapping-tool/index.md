@@ -1,7 +1,7 @@
 ---
 title: "Stakeholder Mapping Tool"
 description: "Learners categorize four university stakeholders by buyer type (economic, technical, user) and influence type (coach, mobilizer, skeptic, friend), then see whom to prioritize and how to engage each."
-image: /sims/stakeholder-mapping-tool/stakeholder-mapping-tool.png
+image: sims/stakeholder-mapping-tool/stakeholder-mapping-tool.png
 og:image: /sims/stakeholder-mapping-tool/stakeholder-mapping-tool.png
 twitter:image: /sims/stakeholder-mapping-tool/stakeholder-mapping-tool.png
 social:

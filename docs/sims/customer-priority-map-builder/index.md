@@ -1,7 +1,7 @@
 ---
 title: "Customer Priority Map Builder"
 description: "Learners rank five competing priorities for a CFO, CTO, and COO, compare each ranking with an expert map, then use the completed Customer Priority Map to judge where a teaching insight aligns or creates tension."
-image: /sims/customer-priority-map-builder/customer-priority-map-builder.png
+image: sims/customer-priority-map-builder/customer-priority-map-builder.png
 og:image: /sims/customer-priority-map-builder/customer-priority-map-builder.png
 twitter:image: /sims/customer-priority-map-builder/customer-priority-map-builder.png
 social:
